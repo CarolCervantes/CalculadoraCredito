@@ -1,0 +1,15 @@
+<resources>
+    <string name="app_name">Calculadora de Crédito</string>
+    <string name="label_monto">Valor del Crédito ($):</string>
+    <string name="hint_monto">Ej: 1000000</string>
+    <string name="label_cuotas">Número de Cuotas Mensuales:</string>
+    <string name="hint_cuotas">Ej: 12</string>
+    <string name="label_interes">Interés Mensual (%):</string>
+    <string name="hint_interes">Ej: 2.0</string>
+    <string name="btn_calcular">CALCULAR CRÉDITO</string>
+    <string name="title_resumen">Resumen del Crédito</string>
+    <string name="label_cuota_mensual">Valor Cuota Mensual:</string>
+    <string name="label_total_credito">Valor Total del Crédito:</string>
+    <string name="label_ganancia_total">Ganancia Total (Intereses):</string>
+    <string name="valor_por_defecto">$ 0.00</string>
+</resources>
